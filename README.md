@@ -1,73 +1,119 @@
-# Welcome to your Lovable project
+# AI-Powered Neurological Activity Analysis Platform
 
-## Project info
+## Overview
+This project is a **tech-focused, AI-powered neurological activity analysis tool** designed to make brain signal interpretation **affordable, explainable, and accessible** to the common population. It analyzes EEG data using biologically inspired models and provides **non-diagnostic, decision-support insights** to aid early neurological understanding.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+The platform is specifically targeted toward **low-resource, rural, and underserved settings**, where access to trained neurologists and advanced diagnostic infrastructure is limited.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## Problem Statement
+Current EEG analysis systems suffer from multiple limitations:
 
-**Use Lovable**
+- Most deep learning models operate on smooth, continuous values, while biological neurons communicate using discrete electrical spikes
+- Poor biological interpretability of EEG-derived patterns
+- Limited explainability for patients and frontline healthcare workers
+- Heavy dependence on costly specialist interpretation
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+These gaps make early detection and understanding of neurological abnormalities difficult and inaccessible for large populations.
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## Proposed Solution
+This project introduces a **web-based EEG analysis platform powered by Spiking Neural Networks (SNNs)** that:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Converts EEG signals into spike-like neural activity
+- Analyzes firing behavior, synchrony, and temporal dynamics
+- Highlights *possible* associations with neurological or mental health conditions
+- Presents results using **Explainable AI (XAI)** with clear visualizations and human-readable explanations
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Key Features
+- Biologically inspired EEG analysis using spiking neural models
+- Pattern-based condition association (non-diagnostic)
+- Explainable AI layer for transparent insights
+- Low-cost, software-only solution
+- Cloud-native, scalable architecture
+- Designed for deployment in rural and low-resource environments
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## System Architecture
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+### Backend
+Responsible for EEG preprocessing, spiking simulation, and analysis logic.
 
-**Edit a file directly in GitHub**
+- **Python 3.10** – Core computation and model execution
+- **NumPy & SciPy** – EEG signal preprocessing and filtering
+- **Spiking Neural Networks (SNNs)** – Spike-based neural activity modeling
+- **FastAPI** – High-performance API for real-time analysis
+- **PostgreSQL** – Stores user, patient, and session metadata
+- **MongoDB** – Efficient storage of EEG time-series and spike data
+- **Redis** – Caching, background jobs, and repeated analysis optimization
+- **Docker** – Portable and reproducible deployment
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+### Frontend
+Focused on usability, interpretability, and visualization.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- **React** – Interactive and modular user interface
+- **Three.js** – 3D brain and neural activity visualization
+- **D3.js** – EEG plots, spike trains, firing rates, and synchrony graphs
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## Explainability & Metrics
+The system exposes interpretable neural metrics such as:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- Firing rate
+- Spike timing patterns
+- Neural synchrony
+- Abnormal rhythmic activity
 
-## How can I deploy this project?
+Each metric is paired with **plain-language explanations** to help non-experts understand why a pattern may be concerning.
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## Use Cases
+- Rural clinics and primary healthcare centers
+- Telemedicine platforms
+- NGOs and government healthcare initiatives
+- Educational and research demonstrations
+- Early neurological screening and triage support
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Affordability & Accessibility
+- Compatible with existing low-cost EEG devices
+- No additional hardware required
+- Reduces dependence on expensive specialist interpretation
+- Suitable for SaaS-based deployment with institutional and public health use
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+
+## Scalability & Extensibility
+- Cloud-based architecture supports horizontal scaling
+- Modular design allows incremental model updates
+- Easily extendable to additional EEG features and neurological conditions
+- Efficient handling of increasing EEG data volumes
+
+---
+
+## Regulatory & Ethical Positioning
+- Non-invasive and software-only
+- Non-diagnostic decision-support system
+- Lower regulatory risk than clinical diagnostic tools
+- Designed to **support**, not replace, medical professionals
+
+---
+
+## Disclaimer
+This platform does **not provide medical diagnoses**. All outputs are informational and intended to support awareness and early guidance only. Clinical decisions must be made by qualified healthcare professionals.
+
+---
+
+## Goal
+To bridge the gap between **affordable EEG testing** and **expert neurological interpretation**, enabling earlier understanding and timely care for populations that need it most.
